@@ -1,0 +1,13 @@
+prefix=D:/ATS checker/venv/Library
+exec_prefix=D:/ATS checker/venv/Library
+libdir=D:/ATS checker/venv/Library/lib
+sharedlibdir=D:/ATS checker/venv/Library/lib
+includedir=D:/ATS checker/venv/Library/include
+
+Name: zlib
+Description: zlib compression library
+Version: 1.2.13
+
+Requires:
+Libs: -L${libdir} -L${sharedlibdir} -lz
+Cflags: -I${includedir}
